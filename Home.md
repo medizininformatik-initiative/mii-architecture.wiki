@@ -15,3 +15,17 @@ Für die Modellierung der MII Gesamtarchitektur wird die Software "3LGM²-Tool" 
 
 Weiterführende Informationen zur Methodik gibt es auf [https://www.3lgm2.de/](https://www.3lgm2.de/).
 
+## Übersicht
+Das Architekturmodell enthält die folgenden Teilmodelle:
+* 00 MII Architecture - Overview
+* 01 MII Architecture - detailed-Overview
+* 02a MII Architecture - Feasibility AKTIN
+* 02b MII Architecture - Feasibility DSF
+* 02c MII Architecture - KDS Report AKTIN
+* 02d MII Architecture - KDS Report DSF
+* 03 MII Architecture - Zentrale Analyse(n) [ToDo]
+* 04 MII Architecture - verteilte Analyse(n) [ToDo]
+* 05 MII Architecture - NUM [ToDo]
+* 05a MII Architecture - NUM fTTP
+* 05b MII Architecture - Datenmanagementstelle [ToDo]
+* MII Data Sharing (SMITH-Entwurf)
