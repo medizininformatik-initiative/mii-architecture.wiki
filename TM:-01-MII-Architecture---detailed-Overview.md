@@ -1,0 +1,2 @@
+Dieses Teilmodell beinhaltet ein detaillierte Darstellung der MII Gesamtarchitektur. Es sind Anwendungssysteme (Rechtecke mit abgerundeten Ecken), aufrufende Schnittstellen (Kreise), bereitstellende Schnittstellen (Dreiecke) und Kommunikationsverbindungen zwischen den Schnittstellen abgebildet.
+![MII-Gesamtarchitektur_01-detailed-Overview_z200](https://user-images.githubusercontent.com/11329281/236264758-d91e574a-0418-4e0e-a8bc-ec1ffd8b26c6.png)
