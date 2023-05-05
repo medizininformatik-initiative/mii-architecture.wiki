@@ -28,4 +28,3 @@ Das Architekturmodell enthält die folgenden Teilmodelle:
 * 05 MII Architecture - NUM [ToDo]
 * 05a MII Architecture - NUM fTTP
 * 05b MII Architecture - Datenmanagementstelle [ToDo]
-* MII Data Sharing (SMITH-Entwurf)
