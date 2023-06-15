@@ -17,14 +17,14 @@ Weiterführende Informationen zur Methodik gibt es auf [https://www.3lgm2.de/](h
 
 ## Übersicht
 Das Architekturmodell enthält die folgenden Teilmodelle:
-* 00 MII Architecture - Overview
-* 01 MII Architecture - detailed-Overview
-* 02a MII Architecture - Feasibility AKTIN
-* 02b MII Architecture - Feasibility DSF
-* 02c MII Architecture - KDS Report AKTIN
-* 02d MII Architecture - KDS Report DSF
-* 03 MII Architecture - Zentrale Analyse(n) [ToDo]
-* 04 MII Architecture - verteilte Analyse(n) [ToDo]
-* 05 MII Architecture - NUM [ToDo]
-* 05a MII Architecture - NUM fTTP
-* 05b MII Architecture - Datenmanagementstelle [ToDo]
+* [00 MII Architecture - Overview](/medizininformatik-initiative/mii-architecture/wiki/TM:-00-MII-Architecture---Overview)
+* [01 MII Architecture - detailed-Overview](/medizininformatik-initiative/mii-architecture/wiki/TM:-01-MII-Architecture---detailed-Overview)
+* [02a MII Architecture - Feasibility AKTIN](/medizininformatik-initiative/mii-architecture/wiki/TM:-02a-MII-Architecture---Feasibility-AKTIN)
+* [02b MII Architecture - Feasibility DSF](/medizininformatik-initiative/mii-architecture/wiki/TM:-02b-MII-Architecture---Feasibility-DSF)
+* [02c MII Architecture - KDS Report AKTIN](/medizininformatik-initiative/mii-architecture/wiki/TM:-02c-MII-Architecture---KDS-Report-AKTIN)
+* [02d MII Architecture - KDS Report DSF](/medizininformatik-initiative/mii-architecture/wiki/TM:-02d-MII-Architecture---KDS-Report-DSF)
+* [03 MII Architecture - Zentrale Analyse(n) [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-03-MII-Architecture---Zentrale-Analyse(n)-%5BToDo%5D)
+* [04 MII Architecture - verteilte Analyse(n) [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-04-MII-Architecture---verteilte-Analyse(n)-%5BToDo%5D)
+* [05 MII Architecture - NUM [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-05-MII-Architecture---NUM-%5BToDo%5D)
+* [05a MII Architecture - NUM fTTP](/medizininformatik-initiative/mii-architecture/wiki/TM:-05a-MII-Architecture---NUM-fTTP)
+* [05b MII Architecture - Datenmanagementstelle [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-05b-MII-Architecture---Datenmanagementstelle-%5BToDo%5D)
