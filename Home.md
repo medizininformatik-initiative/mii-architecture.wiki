@@ -28,3 +28,4 @@ Das Architekturmodell enthält die folgenden Teilmodelle:
 * [05 MII Architecture - NUM [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-05-MII-Architecture---NUM-%5BToDo%5D)
 * [05a MII Architecture - NUM fTTP](/medizininformatik-initiative/mii-architecture/wiki/TM:-05a-MII-Architecture---NUM-fTTP)
 * [05b MII Architecture - Datenmanagementstelle [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-05b-MII-Architecture---Datenmanagementstelle-%5BToDo%5D)
+* [10 MII Architecture - Test infrastructure](/medizininformatik-initiative/mii-architecture/wiki/TM:-10-MII-Architecture---Test-infrastructure)
