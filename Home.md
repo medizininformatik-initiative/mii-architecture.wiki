@@ -17,15 +17,23 @@ Weiterführende Informationen zur Methodik gibt es auf [https://www.3lgm2.de/](h
 
 ## Übersicht
 Das Architekturmodell enthält die folgenden Teilmodelle:
-* [00 MII Architecture - Overview](/medizininformatik-initiative/mii-architecture/wiki/TM:-00-MII-Architecture---Overview)
-* [01 MII Architecture - detailed-Overview](/medizininformatik-initiative/mii-architecture/wiki/TM:-01-MII-Architecture---detailed-Overview)
-* [02a MII Architecture - Feasibility AKTIN](/medizininformatik-initiative/mii-architecture/wiki/TM:-02a-MII-Architecture---Feasibility-AKTIN)
-* [02b MII Architecture - Feasibility DSF](/medizininformatik-initiative/mii-architecture/wiki/TM:-02b-MII-Architecture---Feasibility-DSF)
-* [02c MII Architecture - KDS Report AKTIN](/medizininformatik-initiative/mii-architecture/wiki/TM:-02c-MII-Architecture---KDS-Report-AKTIN)
-* [02d MII Architecture - KDS Report DSF](/medizininformatik-initiative/mii-architecture/wiki/TM:-02d-MII-Architecture---KDS-Report-DSF)
-* [03 MII Architecture - Zentrale Analyse(n) [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-03-MII-Architecture---Zentrale-Analyse(n)-%5BToDo%5D)
-* [04 MII Architecture - verteilte Analyse(n) [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-04-MII-Architecture---verteilte-Analyse(n)-%5BToDo%5D)
-* [05 MII Architecture - NUM [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-05-MII-Architecture---NUM-%5BToDo%5D)
-* [05a MII Architecture - NUM fTTP](/medizininformatik-initiative/mii-architecture/wiki/TM:-05a-MII-Architecture---NUM-fTTP)
-* [05b MII Architecture - Datenmanagementstelle [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-05b-MII-Architecture---Datenmanagementstelle-%5BToDo%5D)
-* [10 MII Architecture - Test infrastructure](/medizininformatik-initiative/mii-architecture/wiki/TM:-10-MII-Architecture-%E2%80%90-Test-infrastructure)
+* [00.1 Overview](/medizininformatik-initiative/mii-architecture/wiki/TM:-00.1-Overview)
+* [00.2 Overview - Detailed](/medizininformatik-initiative/mii-architecture/wiki/TM:-00.2-Overview-‐-Detailed)
+* [00.3 Overview - NUM [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-00.3-Overview-‐-NUM-%5BToDo%5D)
+* [01.1 Data Integration Center (DIC)](/medizininformatik-initiative/mii-architecture/wiki/TM:-01.1-Data-Integration-Center-(DIC))
+* [02.1 FDPG - Website [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-02.1-FDPG-‐-Website-%5BToDo%5D)
+* [02.2a FDPG - Feasibility AKTIN](/medizininformatik-initiative/mii-architecture/wiki/TM:-02.2a-FDPG-‐-Feasibility-AKTIN)
+* [02.2b FDPG - Feasibility DSF](/medizininformatik-initiative/mii-architecture/wiki/TM:-02.2b-FDPG-‐-Feasibility-DSF)
+* 02.3 FDPG - Antragsportal und Projektverwaltung
+* 02.4a FDPG - DIC Dashboard [ToDo]
+* [02.4b FDPG - KDS Report AKTIN](/medizininformatik-initiative/mii-architecture/wiki/TM:-02.4b-FDPG-‐-KDS-Report-AKTIN)
+* [02.4c FDPG - KDS Report DSF](/medizininformatik-initiative/mii-architecture/wiki/TM:-02.4c-FDPG-‐-KDS-Report-DSF)
+* [03.1 Datenmanagementstelle [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-03.1-Datenmanagementstelle-%5BToDo%5D)
+* [04.1 federated Thrusted Third Party (fTTP)](/medizininformatik-initiative/mii-architecture/wiki/TM:-04.1-federated-Thrusted-Third-Party-(fTTP))
+* 05.1 Middleware [ToDo]
+* [06.1 Test infrastructure](/medizininformatik-initiative/mii-architecture/wiki/TM:-06.1-Test-infrastructure)
+* [07.1 Analyse(n) Zentral [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-07.1-Analyse(n)-Zentral-%5BToDo%5D)
+
+* [07.2 Analyse(n) Verteilt [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-07.2-Analyse(n)-Verteilt-%5BToDo%5D)
+
+
