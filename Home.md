@@ -21,7 +21,7 @@ Das Architekturmodell enthält die folgenden Teilmodelle:
 * [00.2 Overview - Detailed](/medizininformatik-initiative/mii-architecture/wiki/TM:-00.2-Overview-‐-Detailed)
 * [00.3 Overview - NUM [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-00.3-Overview-‐-NUM-%5BToDo%5D)
 * [01.1 Data Integration Center (DIC)](/medizininformatik-initiative/mii-architecture/wiki/TM:-01.1-Data-Integration-Center-(DIC))
-* [02.1 FDPG - Website [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-02.1-FDPG-‐-Website-%5BToDo%5D)
+* [02.1 FDPG - Website](/medizininformatik-initiative/mii-architecture/wiki/TM:-02.1-FDPG-‐-Website)
 * [02.2a FDPG - Feasibility AKTIN](/medizininformatik-initiative/mii-architecture/wiki/TM:-02.2a-FDPG-‐-Feasibility-AKTIN)
 * [02.2b FDPG - Feasibility DSF](/medizininformatik-initiative/mii-architecture/wiki/TM:-02.2b-FDPG-‐-Feasibility-DSF)
 * 02.3 FDPG - Antragsportal und Projektverwaltung
