@@ -21,12 +21,11 @@ Das Architekturmodell enthält die folgenden Teilmodelle:
 * [00.2 Overview - Detailed](/medizininformatik-initiative/mii-architecture/wiki/TM:-00.2-Overview-‐-Detailed)
 * [00.3 Overview - NUM [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-00.3-Overview-‐-NUM-%5BToDo%5D)
 * [01.1 Data Integration Center (DIC)](/medizininformatik-initiative/mii-architecture/wiki/TM:-01.1-Data-Integration-Center-(DIC))
+* [01.1b Data Integration Center (DIC) - DIC detailed](/medizininformatik-initiative/mii-architecture/wiki/TM:-01.1b-Data-Integration-Center-(DIC)-%E2%80%90-DIC-detailed)
 * [02.1 FDPG](/medizininformatik-initiative/mii-architecture/wiki/TM:-02.1-FDPG)
-* [02.2a FDPG - Feasibility AKTIN](/medizininformatik-initiative/mii-architecture/wiki/TM:-02.2a-FDPG-‐-Feasibility-AKTIN)
 * [02.2b FDPG - Feasibility DSF](/medizininformatik-initiative/mii-architecture/wiki/TM:-02.2b-FDPG-‐-Feasibility-DSF)
 * 02.3 FDPG - Antragsportal und Projektverwaltung
 * 02.4a FDPG - DIC Dashboard [ToDo]
-* [02.4b FDPG - KDS Report AKTIN](/medizininformatik-initiative/mii-architecture/wiki/TM:-02.4b-FDPG-‐-KDS-Report-AKTIN)
 * [02.4c FDPG - KDS Report DSF](/medizininformatik-initiative/mii-architecture/wiki/TM:-02.4c-FDPG-‐-KDS-Report-DSF)
 * [03.1 Datenmanagementstelle [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-03.1-Datenmanagementstelle-%5BToDo%5D)
 * [04.1 federated Thrusted Third Party (fTTP)](/medizininformatik-initiative/mii-architecture/wiki/TM:-04.1-federated-Thrusted-Third-Party-(fTTP))
@@ -35,5 +34,7 @@ Das Architekturmodell enthält die folgenden Teilmodelle:
 * [07.1 Analyse(n) Zentral [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-07.1-Analyse(n)-Zentral-%5BToDo%5D)
 
 * [07.2 Analyse(n) Verteilt [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-07.2-Analyse(n)-Verteilt-%5BToDo%5D)
+* [99.02.2a FDPG - Feasibility AKTIN (archived)](/medizininformatik-initiative/mii-architecture/wiki/TM:-99.02.2a-FDPG-‐-Feasibility-AKTIN)
+* [99.02.4b FDPG - KDS Report AKTIN (archived)](/medizininformatik-initiative/mii-architecture/wiki/TM:-99.02.4b-FDPG-‐-KDS-Report-AKTIN)
 
 
