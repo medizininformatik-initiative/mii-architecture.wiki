@@ -35,6 +35,6 @@ Das Architekturmodell enthält die folgenden Teilmodelle:
 
 * [07.2 Analyse(n) Verteilt [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-07.2-Analyse(n)-Verteilt-%5BToDo%5D)
 * [99.02.2a FDPG - Feasibility AKTIN (archived)](/medizininformatik-initiative/mii-architecture/wiki/TM:-99.02.2a-FDPG-%E2%80%90-Feasibility-AKTIN-(archived))
-* [99.02.4b FDPG - KDS Report AKTIN (archived)](/medizininformatik-initiative/mii-architecture/wiki/TM:-99.02.4b-FDPG-‐-KDS-Report-AKTIN)
+* [99.02.4b FDPG - KDS Report AKTIN (archived)](/mii-architecture/wiki/TM:-99.02.4b-FDPG-%E2%80%90-KDS-Report-AKTIN-(archived)
 
 
