@@ -27,9 +27,9 @@ Das Architekturmodell enthält die folgenden Teilmodelle:
 * 02.3 FDPG - Antragsportal und Projektverwaltung
 * 02.4a FDPG - DIC Dashboard [ToDo]
 * [02.4c FDPG - KDS Report DSF](/medizininformatik-initiative/mii-architecture/wiki/TM:-02.4c-FDPG-‐-KDS-Report-DSF)
-* [03.1 Datenmanagementstelle [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-03.1-Datenmanagementstelle-%5BToDo%5D)
+* [03.1 Datenmanagementstelle](/medizininformatik-initiative/mii-architecture/wiki/TM:-03.1-Datenmanagementstelle)
 * [04.1 federated Thrusted Third Party (fTTP)](/medizininformatik-initiative/mii-architecture/wiki/TM:-04.1-federated-Thrusted-Third-Party-(fTTP))
-* 05.1 Middleware [ToDo]
+* [05.1 Middleware](/medizininformatik-initiative/mii-architecture/wiki/TM:-05.1-Middleware)
 * [06.1 Test infrastructure](/medizininformatik-initiative/mii-architecture/wiki/TM:-06.1-Test-infrastructure)
 * [07.1 Analyse(n) Zentral [ToDo]](/medizininformatik-initiative/mii-architecture/wiki/TM:-07.1-Analyse(n)-Zentral-%5BToDo%5D)
 
