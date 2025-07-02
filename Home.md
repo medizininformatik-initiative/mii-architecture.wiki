@@ -1,14 +1,16 @@
 # Gesamtarchitektur der Medizininformatik-Initiative (MII)
 ## Einleitung
 
-Die MII entwickelt und implementiert seit 2018 eine nationale Forschungsdateninfrastruktur für den Austausch von Gesundheitsdaten in Deutschland, vgl. Abbildung 1. Diese Infrastruktur ermöglicht es Forschenden über das Forschungsdatenportal für Gesundheit (FDPG) Gesundheitsdaten für Forschungsprojekte zu beantragen. Die Datenintegrationszentren der Universitätskliniken erschließen die klinischen Gesundheitsdaten und stellen diese in einem interoperablen Austauschformat (FHIR, MII Kerndatensatz) bereit. Zur Bereitstellung der Daten wird eine gemeinsame Infrastruktur auf der Basis des Data Sharing Framework (DSF) genutzt. Projektspezifisch übernehmen Datenmanagement- und Treuhandstellen dabei wichtige Aufgaben, wie z.B. die Prüfung des Einwilligungsstatus, die Pseudonymisierung sowie Zusammenführung von Daten unterschiedlicher Standorte.
+Die MII entwickelt und implementiert seit 2018 eine nationale Forschungsdateninfrastruktur für den Austausch von Gesundheitsdaten in Deutschland, vgl. Abbildung 1. Diese Infrastruktur ermöglicht es Forschenden (rosa) über das Forschungsdatenportal für Gesundheit (FDPG) () Gesundheitsdaten für Forschungsprojekte zu beantragen. Die Datenintegrationszentren der Universitätskliniken erschließen die klinischen Gesundheitsdaten und stellen diese in einem interoperablen Austauschformat (FHIR, MII Kerndatensatz) bereit. Zur Bereitstellung der Daten wird eine gemeinsame Infrastruktur auf der Basis des Data Sharing Framework (DSF) genutzt. Projektspezifisch übernehmen Datenmanagement- und Treuhandstellen dabei wichtige Aufgaben, wie z.B. die Prüfung des Einwilligungsstatus, die Pseudonymisierung sowie Zusammenführung von Daten unterschiedlicher Standorte.
 
-<img src="https://github.com/user-attachments/assets/57fe0f36-49d1-4154-bbaf-82b6912b7dbb" width="20%">
+<img src="https://github.com/user-attachments/assets/57fe0f36-49d1-4154-bbaf-82b6912b7dbb" width="30%">
 
 _Abbildung 1: Übersicht Gesamtarchitektur_
 
 
 In der MII Taskforce übergreifende Schnittstellen werden Informationen zur MII Data Sharing Architetktur (FDPG, DSF, usw.) gesammelt und in ein Architekturmodell "MII Gesamtarchitektur" überführt.
+
+Weiterführende Beschreibungen der MII Gesamtarchitektur befinden sich im Dokument [MII-Gesamtinfrastrukturbeschreibung_v1.1](https://tmfev.sharepoint.com/:w:/r/sites/tmf/mi-i/bergreifende%20Schnittstellen/06_Ergebnisse-Dokumente/Gesamtinfrastruktur/MII-Gesamtinfrastrukturbeschreibung_v1.1(in%20Bearbeitung).docx?d=w79a29f770f8c4b71a1aca9c8d7f37f0e&csf=1&web=1&e=iT3m86).
 
 ## Modellierung
 
