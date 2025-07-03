@@ -10,7 +10,7 @@ _Abbildung 1: Übersicht Gesamtarchitektur_
 
 In der MII Taskforce übergreifende Schnittstellen werden Informationen zur MII Data Sharing Architetktur (FDPG, DSF, usw.) gesammelt und in ein Architekturmodell "MII Gesamtarchitektur" überführt.
 
-Weiterführende Beschreibungen der MII Gesamtarchitektur befinden sich im Dokument [MII-Gesamtinfrastrukturbeschreibung_v1.1](https://tmfev.sharepoint.com/:w:/r/sites/tmf/mi-i/bergreifende%20Schnittstellen/06_Ergebnisse-Dokumente/Gesamtinfrastruktur/MII-Gesamtinfrastrukturbeschreibung_v1.1(in%20Bearbeitung).docx?d=w79a29f770f8c4b71a1aca9c8d7f37f0e&csf=1&web=1&e=iT3m86).
+Weiterführende Beschreibungen der MII Gesamtarchitektur befinden sich im Dokument [MII-Gesamtinfrastrukturbeschreibung_v1.0.pdf](https://tmfev.sharepoint.com/:b:/r/sites/tmf/mi-i/Aufbau%20und%20Vernetzungsphase/07_DIZ-Onboarding/Gesamtinfrastrukturbeschreibung/MII-Gesamtinfrastrukturbeschreibung_v1.0.pdf?csf=1&web=1&e=MHiSMW)?csf=1&web=1&e=MHiSMW).
 
 ## Modellierung
 
